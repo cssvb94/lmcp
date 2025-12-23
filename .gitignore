@@ -70,3 +70,6 @@ roslynator-analysis.xml
 # Configuration files (may contain sensitive data)
 .mcp.json
 dotnet-tools.json
+
+# Continue directories (temporary workspace data)
+.continue/
