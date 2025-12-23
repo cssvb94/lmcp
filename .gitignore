@@ -34,7 +34,6 @@ TestResults/
 
 # Project-specific exclusions
 memos/
-*.md
 
 # IDE files
 .idea/
