@@ -1,0 +1,16 @@
+Short text for embedding test
+This is a longer piece of text that contains multiple sentences and should provide a good test case for the embedding service. It includes various words and concepts that can be vectorized.
+
+Technical documentation about C# programming, including classes, methods, interfaces, and design patterns. This covers object-oriented concepts, inheritance, polymorphism, and encapsulation.
+
+A very brief message.
+
+[Empty line for edge case testing]
+
+Machine learning algorithms process data to find patterns and make predictions. Natural language processing involves understanding and generating human language through computational methods.
+
+The weather today is sunny with temperatures around 75 degrees Fahrenheit. Climate change affects global weather patterns and requires immediate attention.
+
+Quantum computing uses quantum mechanics principles to perform calculations that classical computers cannot efficiently solve. This emerging technology has potential applications in cryptography, optimization, and drug discovery.
+
+Artificial intelligence systems can learn from data without being explicitly programmed for specific tasks. Deep learning neural networks have achieved remarkable success in image recognition and language understanding.

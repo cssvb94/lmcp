@@ -1,0 +1,228 @@
+// Comprehensive multi-language bracket testing
+// This file contains balanced and unbalanced bracket scenarios across multiple programming languages
+
+// ===== C# Test Cases =====
+namespace Test {
+    // Single line comment with { braces }
+    /* Multi-line comment with { nested { braces } } */
+
+    /// <summary>
+    /// XML doc comment with { "json": "example" }
+    /// </summary>
+    public class TestClass<T> where T : class {
+        public void Method() {
+            // Strings with braces (should be ignored)
+            string regular = "{ balanced in string }";
+            string verbatim = @"{ ignore verbatim string }";
+            string interpolated = $"Value: {42}";
+            string escaped = "{\"key\": \"value with {nested} braces\"}";
+
+            // Balanced structures
+            if (true) {
+                Console.WriteLine("ok");
+            }
+
+            // Generic types and collections
+            var dict = new Dictionary<string, List<int>> {
+                ["key"] = new List<int> { 1, 2, 3 }
+            };
+
+            // LINQ expressions
+            var query = from x in new[] { 1, 2, 3 }
+                       where x > 1
+                       select x;
+
+            // Lambda expressions
+            Func<int, bool> func = x => {
+                return x > 0;
+            };
+
+            // Switch expressions
+            var result = 5 switch {
+                1 => "one",
+                5 => "five",
+                _ => "other"
+            };
+
+            // Unbalanced: missing closing brace for method
+        }
+    }
+}
+
+// ===== JavaScript/TypeScript Test Cases =====
+function jsTest() {
+    // Comments with braces
+    /* { block comment } */
+    // { line comment }
+
+    // Strings (both single and double quotes)
+    var doubleStr = "{ ignore in double quotes }";
+    var singleStr = '{ ignore in single quotes }';
+    var template = `Template with ${"nested {braces}"}`;
+
+    // Balanced structures
+    if (true) {
+        console.log("balanced");
+    }
+
+    // Objects and arrays
+    var obj = {
+        key: "{ string in object }",
+        nested: {
+            array: ["{ item1 }", "{ item2 }"]
+        }
+    };
+
+    // Arrow functions
+    const func = (param) => {
+        if (param) {
+            return { result: "ok" };
+        }
+    };
+
+    // Unbalanced: missing closing brace
+}
+
+// ===== Python Test Cases =====
+def python_test():
+    # Comments with braces
+    # { ignore in comment }
+
+    """Docstring with { braces }"""
+
+    # Strings
+    single = '{ ignore }'
+    double = "{ ignore }"
+    triple = """{ triple quoted }"""
+    raw = r"{ raw string }"
+
+    # Balanced structures
+    if True:
+        print("balanced")
+
+    # Dictionaries and lists
+    data = {
+        "key": "{ string in dict }",
+        "list": ["{ item1 }", "{ item2 }"]
+    }
+
+    # Comprehensions
+    result = [x for x in [1, 2, 3] if x > 1]
+
+    # Function definitions
+    def nested():
+        return { "result": "ok" }
+
+    # Unbalanced: missing closing paren and brace
+# ===== Java Test Cases =====
+public class JavaTest {
+    // Comments with braces
+    /* { multi-line } */
+    // { single line }
+
+    public void method() {
+        // Strings
+        String str = "{ ignore in string }";
+
+        // Balanced structures
+        if (true) {
+            System.out.println("balanced");
+        }
+
+        // Collections
+        Map<String, List<String>> map = new HashMap<>() {{
+            put("key", Arrays.asList("{ item1 }", "{ item2 }"));
+        }};
+
+        // Generic methods
+        List<String> result = processData(Arrays.asList("a", "b"));
+
+        // Unbalanced: missing closing brace for method
+    }
+
+    private <T> List<T> processData(List<T> input) {
+        return input.stream()
+            .filter(item -> item != null)
+            .collect(Collectors.toList());
+    }
+}
+
+// ===== JSON Test Cases =====
+{
+    "comment": "JSON doesn't support comments, only strings",
+    "stringWithBraces": "{ ignore in JSON string }",
+    "nestedObject": {
+        "key": "{ nested string }",
+        "array": [
+            "{ item1 }",
+            "{ item2 }",
+            {
+                "deeplyNested": "{ very nested }"
+            }
+        ]
+    },
+    "unbalancedArray": ["{ balanced }", "{ unbalanced"
+}
+
+// ===== HTML/XML Test Cases =====
+<div class="container">
+    <!-- { ignore in HTML comment } -->
+    <![CDATA[ { ignore in CDATA } ]]>
+    <p>Text with { braces }</p>
+    <script>
+        // { ignore in script }
+        var obj = { key: "{ string }" };
+        if (true) {
+            console.log("balanced");
+        }
+        // Unbalanced: missing brace
+    </script>
+    <style>
+        /* { ignore in CSS } */
+        .class { color: red; }
+    </style>
+</div>
+<!-- Overall unbalanced due to missing closing tags -->
+
+// ===== YAML Test Cases =====
+# YAML comments with { braces }
+# { ignore in comment }
+
+data:
+  string: "{ ignore in YAML string }"
+  nested:
+    key: "{ nested value }"
+    list:
+      - "{ item1 }"
+      - "{ item2 }"
+  unbalanced: "{ missing quote
+
+// ===== SQL Test Cases =====
+-- SQL comments with { braces }
+-- { ignore in comment }
+
+/* Multi-line { comment } */
+
+SELECT *
+FROM users
+WHERE name = '{ ignore in string }'
+  AND (status = 'active'  -- Unbalanced paren
+  AND created > '2024-01-01';
+
+-- Subqueries with balanced structures
+SELECT u.name,
+       (SELECT COUNT(*) FROM orders o WHERE o.user_id = u.id) as order_count
+FROM users u
+WHERE u.active = true;
+
+// ===== Configuration Files =====
+
+// INI style
+[section]
+key = { ignore in value }
+# { comment }
+
+// Properties style
+app.name = My App
+app.config = { json: "value" }
+# { comment }

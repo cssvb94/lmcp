@@ -1,0 +1,43 @@
+// C# cases - should ignore brackets in comments and strings
+namespace Test {
+    // { ignore this in comment }
+    /* { also ignore } */
+    public class TestClass {
+        public void Method() {
+            string s = "{ balanced in string }";  // Ignore
+            string verbatim = @"{ ignore verbatim }";  // Ignore
+            string escaped = "{\"key\": \"value\"}";  // Ignore
+            if (true) {  // Balanced
+                Console.WriteLine("ok");
+            } else {
+            // Unbalanced: missing } here
+        }
+    }
+}
+
+// JS case - similar to C# but single quotes too
+function jsTest() {
+    // { ignore comment }
+    /* { block ignore } */
+    var str = '{ ignore }';
+    var single = '{ ignore single }';
+    if (true) { }  // Balanced
+    // Unbalanced: {
+}
+
+// JSON case - no comments, only strings
+{
+    "key": "{ ignore in string }",
+    "array": ["{ balanced }", "{ unbalanced"]
+}
+
+// HTML case - comments and possible scripts
+<div>{ balanced }</div>
+<!-- { ignore in comment } -->
+<script>
+    // { ignore in script comment }
+    var obj = { key: "{ ignore }" };
+    if (true) { }  // Balanced
+    // Unbalanced: {
+</script>
+// Overall unbalanced due to missing }

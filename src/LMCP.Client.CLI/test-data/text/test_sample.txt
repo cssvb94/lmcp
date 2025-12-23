@@ -1,0 +1,21 @@
+This is a sample text file for testing text analysis tools.
+
+It contains multiple sentences and paragraphs to provide a good test case for word counting, line counting, and character analysis.
+
+The quick brown fox jumps over the lazy dog. This pangram contains every letter of the English alphabet at least once.
+
+Text analysis tools should be able to:
+- Count the total number of words
+- Count the total number of lines
+- Calculate character statistics
+- Identify different types of characters
+
+This file includes various punctuation marks: periods, commas, semicolons, colons, exclamation points, question marks, and parentheses.
+
+It also contains numbers like 123, 456, and 789, as well as special characters such as @, #, $, %, &, *.
+
+The text spans multiple lines and includes both short sentences and longer, more complex ones that might test the limits of text processing algorithms.
+
+Some lines are intentionally left blank to test how tools handle whitespace and empty lines.
+
+This comprehensive test file should provide adequate coverage for most text analysis scenarios.

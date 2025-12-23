@@ -1,0 +1,17 @@
+This is a sample text file for testing text manipulation tools.
+
+It contains multiple lines of content that can be used for testing various manipulation operations such as:
+- Replacing text
+- Appending content
+- Prepending content
+- Inserting text at specific positions
+
+The content includes various types of text:
+- Regular paragraphs
+- Lists and bullet points
+- Special characters and symbols
+- Numbers and dates
+
+Some lines are intentionally short, while others are longer to test different scenarios.
+
+This file serves as a base for manipulation testing, where tools can safely modify copies without affecting the original test data.

@@ -1,0 +1,59 @@
+{
+  "testCases": [
+    {
+      "name": "Similar technical concepts",
+      "text1": "Machine learning algorithms process data",
+      "text2": "Artificial intelligence systems analyze information",
+      "expectedSimilarity": "high",
+      "description": "Both texts discuss AI/ML concepts"
+    },
+    {
+      "name": "Weather vs climate",
+      "text1": "The weather today is sunny",
+      "text2": "Climate change affects global patterns",
+      "expectedSimilarity": "medium",
+      "description": "Related but different concepts"
+    },
+    {
+      "name": "Programming languages",
+      "text1": "C# programming with classes and methods",
+      "text2": "Weather forecasting using mathematical models",
+      "expectedSimilarity": "low",
+      "description": "Unrelated technical domains"
+    },
+    {
+      "name": "Empty vs content",
+      "text1": "",
+      "text2": "This is some content",
+      "expectedSimilarity": "none",
+      "description": "Empty text should not match"
+    },
+    {
+      "name": "Identical content",
+      "text1": "The quick brown fox jumps over the lazy dog",
+      "text2": "The quick brown fox jumps over the lazy dog",
+      "expectedSimilarity": "perfect",
+      "description": "Identical strings should have perfect similarity"
+    },
+    {
+      "name": "Synonyms",
+      "text1": "The automobile is a fast vehicle",
+      "text2": "The car is a quick transportation device",
+      "expectedSimilarity": "high",
+      "description": "Synonyms should show high similarity"
+    },
+    {
+      "name": "Programming paradigms",
+      "text1": "Object-oriented programming with inheritance",
+      "text2": "Functional programming with immutable data",
+      "expectedSimilarity": "medium",
+      "description": "Different but related programming concepts"
+    }
+  ],
+  "metadata": {
+    "description": "Test cases for semantic similarity evaluation",
+    "version": "1.0",
+    "created": "2024-12-23",
+    "embeddingModel": "nomic-embed-text"
+  }
+}

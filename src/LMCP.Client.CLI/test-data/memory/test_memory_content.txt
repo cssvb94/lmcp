@@ -1,0 +1,14 @@
+This is sample content for testing the memory system functionality.
+
+The memory system stores and retrieves information using semantic search capabilities. It uses embedding vectors to find related content based on meaning rather than exact keyword matches.
+
+Key features include:
+- Semantic search using vector similarity
+- Hierarchical tag support for organization
+- Automatic content indexing
+- Importance scoring for prioritization
+- Access tracking for usage analytics
+
+This content can be used to test memory storage, retrieval, and search operations. The embedding service converts text into numerical vectors that capture semantic meaning.
+
+Memory entries can be tagged with hierarchical categories like "work/project/documentation" or "personal/notes/ideas". This allows for flexible organization and filtering of stored information.

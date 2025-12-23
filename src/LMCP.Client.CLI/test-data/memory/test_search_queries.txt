@@ -1,0 +1,36 @@
+# Memory Search Query Test Cases
+
+## Basic Search Queries
+embedding service test
+memory system functionality
+semantic search capabilities
+vector similarity search
+
+## Technical Queries
+machine learning algorithms
+natural language processing
+embedding vector generation
+semantic similarity calculation
+
+## Complex Queries
+how does the memory system store and retrieve information
+what are the key features of semantic search
+explain hierarchical tag support
+how do embeddings work for text similarity
+
+## Edge Cases
+(empty line)
+
+very short query
+a query that is extremely long and contains many words to test how the system handles verbose search requests with lots of content and multiple concepts
+
+## Special Characters and Numbers
+query with numbers 123 456 789
+special characters @ # $ % & * ( ) [ ] { }
+mixed content: numbers 42 and symbols @#$ with text
+
+## Similar Concepts
+automobile transportation vehicle
+programming coding development software
+AI artificial intelligence machine learning
+database storage persistence

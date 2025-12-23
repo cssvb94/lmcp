@@ -1,0 +1,71 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+        <AllowMissingPrunePackageData>true</AllowMissingPrunePackageData>
+        <DisableMSBuildAssemblyCopyCheck>true</DisableMSBuildAssemblyCopyCheck>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Build.Tasks.Core" Version="18.0.2" />
+        <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.14.0" />
+        <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="10.1.1" />
+        <PackageReference Include="Microsoft.SemanticKernel.Abstractions" Version="1.68.0" />
+        <PackageReference Include="Serilog.AspNetCore" Version="8.0.0" />
+        <PackageReference Include="Serilog.Sinks.Console" Version="6.0.0" />
+        <PackageReference Include="Serilog.Sinks.Console.LogThemes" Version="0.4.0" />
+        <PackageReference Include="Serilog.Expressions" Version="5.0.0" />
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.0" />
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="7.0.0" />
+        <PackageReference Include="ModelContextProtocol" Version="0.5.0-preview.1" />
+        <PackageReference Include="ModelContextProtocol.AspNetCore" Version="0.5.0-preview.1" />
+        <PackageReference Include="OllamaSharp" Version="5.4.12" />
+        <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.2.1" />
+        <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="4.14.0" />
+        <PackageReference Include="Microsoft.Build.Locator" Version="1.7.8" />
+        <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="../LMCP.Core/LMCP.Core.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Compile Include="Program.cs" />
+        <Compile Include="Configuration/*.cs" />
+        <Compile Include="Tools/*.cs" />
+        <Compile Include="Services/Search/*.cs" />
+        <Compile Include="Services/AI/*.cs" />
+        <Compile Include="Services/Roslynator/*.cs" />
+        <Compile Include="Services/JetBrains/*.cs" />
+        <Compile Include="Services/Agent/IAgentRegistryService.cs" />
+        <Compile Include="Services/Agent/IAgentHandshakeService.cs" />
+        <Compile Include="Services/Memory/*.cs" />
+        <Compile Include="Services/Storage/*.cs" />
+        <Compile Include="Controllers/Agent/*.cs" />
+        <Compile Include="Middleware/*.cs" />
+        <Compile Include="Logging/*.cs" />
+        <Compile Include="Services/Agent/AgentRegistryService.cs" />
+        <Compile Include="Services/Agent/AgentHandshakeService.cs" />
+        <Compile Include="Services/Agent/AgentAuthenticationService.cs" />
+        <Compile Include="Services/Agent/IAgentAuthenticationService.cs" />
+        <Compile Include="Services/ICodeComplexityService.cs" />
+        <Compile Include="Services/CodeComplexityService.cs" />
+        <Compile Include="Services/INuGetSecurityService.cs" />
+        <Compile Include="Services/NuGetSecurityService.cs" />
+        <Compile Include="Services/IAssemblySecurityService.cs" />
+        <Compile Include="Services/AssemblySecurityService.cs" />
+        <Compile Include="Services/ISecretsDetectionService.cs" />
+        <Compile Include="Services/SecretsDetectionService.cs" />
+        <Compile Include="Services/IPerformanceProfilingService.cs" />
+        <Compile Include="Services/PerformanceProfilingService.cs" />
+        <Compile Include="Services/IArchitectureComplianceService.cs" />
+        <Compile Include="Services/ArchitectureComplianceService.cs" />
+        <Compile Include="Services/IOwaspSecurityService.cs" />
+        <Compile Include="Services/OwaspSecurityService.cs" />
+    </ItemGroup>
+
+</Project>

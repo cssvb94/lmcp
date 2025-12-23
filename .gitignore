@@ -1,0 +1,72 @@
+# Build outputs
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.exe.config
+
+# User-specific files
+.vscode/settings.json
+.vs/
+*.user
+*.suo
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs and test results
+*.log
+logs/
+TestResults/
+*.trx
+
+# Test files and directories
+tests/
+test/
+TestResults/
+*.testsettings
+
+# Project-specific exclusions
+memos/
+*.md
+
+# IDE files
+.idea/
+*.tmp
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Coverage reports
+coverage/
+*.coverage
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Planning and progress files
+*-Implementation-Plan.json
+*-plan.json
+*-progress.json
+embedding-test.json
+inspect.json
+memo-test-results.json
+migration_plan.json
+jetbrains-inspection.xml
+roslynator-analysis.xml
+
+# Shell scripts
+*.sh
+
+# Configuration files (may contain sensitive data)
+.mcp.json
+dotnet-tools.json

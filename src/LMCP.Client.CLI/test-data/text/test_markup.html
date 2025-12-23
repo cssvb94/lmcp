@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Document</title>
+    <style>
+        /* CSS with braces that should be ignored in bracket checking */
+        .container { margin: 0 auto; max-width: 1200px; }
+        .header { background: #333; color: white; }
+        .content { padding: 20px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header class="header">
+        <h1>Sample HTML Document</h1>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+                <li>
+                    <a href="#about">About</a>
+                </li>
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section id="home">
+            <h2>Welcome</h2>
+            <p>This is a sample HTML document for text analysis testing.</p>
+            <p>It contains various HTML elements and structures.</p>
+
+            <div class="features">
+                <h3>Features</h3>
+                <ul>
+                    <li>Multiple paragraphs</li>
+                    <li>Nested elements</li>
+                    <li>Links and navigation</li>
+                    <li>Forms and inputs</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About This Document</h2>
+            <p>This document serves as a test case for text analysis tools.</p>
+            <p>It includes comments, scripts, and various markup elements.</p>
+
+            <!-- HTML comment with { braces } that should be ignored -->
+            <blockquote>
+                "Text analysis is the process of deriving information from text."
+            </blockquote>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Form</h2>
+            <form action="/submit" method="post">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5"></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Sample Document. All rights reserved.</p>
+        <p>Contact: info@example.com</p>
+    </footer>
+</div>
+
+<script>
+        // JavaScript with braces that should be handled differently
+        const data = { message: "Hello from script!" };
+
+        function showMessage() {
+            console.log(data.message);
+            // { script-level braces }
+        }
+
+        // Event listener
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Document loaded');
+            showMessage();
+        });
+    </script>
+
+<!-- Another comment with { braces } -->
+<!--
+Multi-line comment
+with { nested braces }
+that should be ignored
+-->
+</body>
+</html>
